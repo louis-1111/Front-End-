@@ -1,0 +1,81 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.Parent{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    margin: 10px;
+
+   
+    .gparent1{
+        display: flex;
+        gap: 20px;
+
+    }
+}
+.child{
+    display: flex;
+    gap: 20px;
+}
+.child a{
+    text-decoration: none;
+    color: black;
+    font-weight: 300;
+}
+.parent3{
+    display: flex;
+    gap: 20px;
+}
+.parent3 img{
+    width: 25px;
+    height: 25px;
+
+}
+.box{
+    background-color: black;
+    display: flex;
+    justify-content: center;
+}
+.box h2{
+    color: white;
+    font-size:small;
+    font-weight: 400px;
+    padding: 25px;
+    text-align: center;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+
+}
+.browse{
+    padding: 50px;
+    padding-top: 80px;
+}
+.boxparent{
+    display: grid;
+    grid-template-columns:  1fr 1fr;
+    justify-items: center;
+    align-content: center;
+    align-items: start;
+    padding: 16px;
+    width: 90%;
+    
+   
+}
+
+
+.boxparent1{
+    min-width: 0;
+}
+.boxparent1{
+    display: grid;
+    grid-template-columns: 2fr 2fr;
+    gap: 10px;
+}
+.box0{
+    height: 500px;
+
+    
+}
+
