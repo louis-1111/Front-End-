@@ -84,3 +84,18 @@ body{
     width: 60px !important;
     height: 60px;
 }
+
+.zoom-btn {
+    padding: 12px 24px;
+    font-size: 16px;
+    background-color: darkred;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: transform 0.25s ease;
+}
+
+.zoom-btn:hover {
+    transform: scale(1.1);
+}
