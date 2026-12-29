@@ -28,11 +28,11 @@ let Age =25;
 let isActive=true;
 let score;
 let empty=null;
-console.log(username);
-console.log(Age);
-console.log(isActive);
-console.log(score);
-console.log(empty);
+console.log(typeof(username));
+console.log(typeof Age);
+console.log(typeof isActive);
+console.log(typeof score);
+console.log(typeof empty);
 
 console.log(TASK-5);
 var name="Felin";
