@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+       console.log("Task 1 – Student Attendance Checker (if)");
+       let Total_classes=100;
+       let Attended_classes=65;
+       let percentage= (Attended_classes /100)*100
+       if(Attended_classes<75){
+        console.log(" Your attendance percentage is = " +  percentage   + " Low Attendance Warning");
+       }
+
+       console.log("Task 2 – ATM Withdrawal System (if...else)")
+       let Account_balance=10000;
+       let Withdrawal_amount =3000;
+      
+       if(Withdrawal_amount >0 && Withdrawal_amount <=Account_balance){
+         let Balance= Account_balance - Withdrawal_amount;
+        console.log("Withdrawl Successful" + Balance );
+       }
+
+       console.log("Task 3 – Student Grade Calculator (if...else if...else)")
+       let Tamil=85;
+       let English = 75;
+       let Mathematics = 90;
+       let Science =80;
+       let Social =70;
+       let Total_mark=tamil + English + Mathematics + Science + Social +" /500";
+       let Percentage = (Total_mark/500)*100 ;
+       console.log("Total mark = " + Total_mark);
+       console.log("Percentage = " + Percentage );
+
+       let grade;
+       let result;
+       if(Tamil <35 || English <35 || Mathematics <35 || Science <35 || Social<35 ){
+        grade="F";
+        result="Fail";
+       }
+       if(Percentage >=90 ){
+        grade="A+";
+        result="Pass";
+       }
+       else if( Percentage >=80 ){
+        grade="A";
+        result="Pass";
+       }
+       else if(Percentage >= 70){
+        grade="B";
+        result="Pass";
+       }
+       else if(Percentage >= 60){
+        grade="C";
+        result="Pass";
+       }
+       else if(Percentage >= 50){
+        grade="D";
+        result="Pass";
+       }
+       else if( Percentage < 50){
+        grade="E";
+        result="Fail";
+       }
+
+       console.log("Grade: " + grade);
+       console.log("Result: " + result )
+       
+
+
+    </script>
+    
+</body>
+</html>
